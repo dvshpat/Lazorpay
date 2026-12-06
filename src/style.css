@@ -20,3 +20,30 @@
   --color-deep-blue-head: #162f56;
   --color-gray-2: #525a76;
 }
+
+/* products cards */
+.product-section { background: linear-gradient(180deg, #fff 0%, #f8fbff 100%); }
+.feature-card { position: relative; min-height: 230px; padding: 1.75rem; border: 1px solid #e4e9f1; border-radius: .5rem; background: #fff; box-shadow: 0 8px 24px rgba(22, 47, 86, .04); transition: transform .2s ease, box-shadow .2s ease; }
+.feature-card:hover { transform: translateY(-5px); box-shadow: 0 16px 32px rgba(22, 47, 86, .1); }
+.feature-card h3 { color: var(--color-deep-blue-head); font: 800 1.2rem var(--font-mullish); margin: 1rem 0 .65rem; }
+.feature-card p { color: var(--color-gray-text); font: 400 .92rem/1.6 var(--font-mullish); }
+.feature-card a, .primary-button, .cta-button { display: inline-flex; align-items: center; gap: .45rem; color: var(--color-light-blue); font: 800 .88rem var(--font-mullish); margin-top: 1.25rem; }
+.feature-card a svg, .primary-button svg, .cta-button svg { width: 16px; }
+.feature-icon { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 8px; color: #fff; background: var(--color-light-blue); }
+.feature-icon svg { width: 21px; }
+.feature-card-highlight { background: var(--color-deep-blue); border-color: var(--color-deep-blue); }
+.feature-card-highlight h3 { color: #fff; }.feature-card-highlight p { color: #b7c6dc; }.feature-card-highlight a { color: var(--color-green-light); }
+/* banking section */
+.banking-section { background: radial-gradient(circle at 85% 15%, #214a84, transparent 32%), var(--color-deep-blue); }
+.section-eyebrow { font: 800 .75rem var(--font-mullish); letter-spacing: .12em; color: var(--color-green-light); }
+.banking-section li { display: flex; gap: .65rem; align-items: center; font: 600 .95rem var(--font-mullish); }.banking-section li svg { width: 18px; }
+.primary-button { padding: .8rem 1rem; border-radius: .2rem; color: #fff; background: var(--color-light-blue); }
+.banking-panel { padding: 1.6rem; border: 1px solid rgba(135, 177, 235, .35); border-radius: .75rem; color: #fff; background: rgba(255,255,255,.08); box-shadow: 0 20px 45px rgba(0,0,0,.23); backdrop-filter: blur(8px); }
+.panel-top, .panel-row { display: flex; justify-content: space-between; align-items: center; color: #bbcae1; font: 500 .83rem var(--font-mullish); }.panel-top svg { width: 19px; }.banking-panel strong { display: block; font: 800 2rem var(--font-mullish); margin: .6rem 0 1.5rem; }
+.mini-chart { height: 92px; display: flex; align-items: end; justify-content: space-between; gap: 8px; border-bottom: 1px solid rgba(255,255,255,.18); padding: 0 4px 10px; }.mini-chart span { flex: 1; border-radius: 3px 3px 0 0; background: linear-gradient(#65d2ac, #2b84ea); }.mini-chart span:nth-child(1){height:30%}.mini-chart span:nth-child(2){height:48%}.mini-chart span:nth-child(3){height:38%}.mini-chart span:nth-child(4){height:74%}.mini-chart span:nth-child(5){height:57%}.mini-chart span:nth-child(6){height:88%}.mini-chart span:nth-child(7){height:100%}
+.panel-row { padding-top: 1rem; }.panel-row b { color: #fff; font-weight: 700; }
+/* cards for why section */
+.stat-card { padding: 1.4rem; border: 1px solid #e1e8f2; border-radius: .45rem; background: #fff; }.stat-card svg { color: var(--color-light-blue); width: 24px; }.stat-card b { display: block; color: var(--color-deep-blue-head); font: 800 1rem var(--font-mullish); margin: .8rem 0 .4rem; }.stat-card p { color: var(--color-gray-text); font: .88rem/1.5 var(--font-mullish); }
+.cta-section { background: linear-gradient(120deg, #0a5dbb, #1a8bf1); }.cta-button { margin: 0; padding: .8rem 1.1rem; border-radius: .2rem; color: var(--color-light-blue); background: #fff; white-space: nowrap; }.footer-links { display: flex; flex-direction: column; gap: .6rem; }.footer-links b { font: 800 .95rem var(--font-mullish); }.footer-links a { color: #b8c5d8; font: 500 .84rem var(--font-mullish); }.footer-links a:hover { color: var(--color-light-blue); }
+@media (max-width: 900px) { .sticky nav { position: static; } nav .relative { width: 92%; } nav ul { display: none; } .banking-panel { max-width: 480px; } }
+@media (max-width: 640px) { .feature-card { min-height: auto; } .banking-panel strong { font-size: 1.6rem; } }
